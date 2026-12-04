@@ -50,7 +50,7 @@ dev = [
   "redis>=5",
   "ruff==0.17.6",
   "testcontainers[redis]>=4.10",
-  "ty==0.0.84",
+  "ty==1.1.0",
 ]
 docs = ["mkdocs==1.6.1", "mkdocs-material==9.8.2", "mike==2.2.0"]
 
@@ -139,7 +139,7 @@ module = "testcontainers.*"
 ignore_missing_imports = true
 
 [tool.ty.rules]
-invalid-method-override = "ignore"
+incompatible-method-override = "ignore"
 
 [tool.ty.environment]
 python-version = "3.12"
@@ -152,8 +152,8 @@ respect-type-ignore-comments = false
 include = ["django_tasks_celery/**"]
 
 [tool.ty.overrides.rules]
-unresolved-import = "ignore"
-unresolved-attribute = "ignore"
+import-not-found = "ignore"
+missing-attribute = "ignore"
 invalid-argument-type = "ignore"
 invalid-type-arguments = "ignore"
 
@@ -161,7 +161,7 @@ invalid-type-arguments = "ignore"
 include = ["tests/**"]
 
 [tool.ty.overrides.rules]
-unresolved-attribute = "ignore"
+missing-attribute = "ignore"
 invalid-argument-type = "ignore"
 invalid-assignment = "ignore"
 
