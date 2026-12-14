@@ -146,21 +146,19 @@ wheels = [
 
 [[package]]
 name = "celery-asyncio"
-version = "6.0.0a2"
+version = "6.0.0a7"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
     { name = "click" },
     { name = "click-didyoumean" },
     { name = "click-plugins" },
-    { name = "click-repl" },
-    { name = "kombu-asyncio" },
     { name = "python-dateutil" },
     { name = "tzlocal" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/bc/b6/d15e3ac5e64528d0c6c90aa4ddab89dba7812fe3d00158b9f78428361b3c/celery_asyncio-6.0.0a2.tar.gz", hash = "sha256:4f6a2be7083a4acd57aa77b05ca8ddada0d05b2471f6bb7e16c3472204f71d95", size = 305548, upload-time = "2026-03-14T12:22:37.068Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/9c/18/0e21a98aec795381182ea9c862767e2cfacf6f7565fbc8d04e5daf523dcb/celery_asyncio-6.0.0a7.tar.gz", hash = "sha256:c31e7aa8a2db457a634aabd27ad9a57d561d17021fde339692758b3c4309947a", size = 866874, upload-time = "2026-11-30T21:36:57.729Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/39/6a/2db22d55ddc0a3c66f9a65ad027cf4a71b343ea91d66ec9d52490937d9d3/celery_asyncio-6.0.0a2-py3-none-any.whl", hash = "sha256:e251c02bfe3b6065b606d7eabc2943c2a369b35b64f589e428f34681453b338b", size = 352527, upload-time = "2026-03-14T12:22:35.222Z" },
+    { url = "https://files.pythonhosted.org/packages/31/11/6ddc0f92bcee42846dbb285970b18e061f709e76a5df51a8008c3b2963ed/celery_asyncio-6.0.0a7-py3-none-any.whl", hash = "sha256:240cb6996dd12e7d31a4348d1ac3322f7c913a5c40abf12e03c95dd64d6ad63e", size = 530537, upload-time = "2026-11-30T21:36:55.697Z" },
 ]
 
 [[package]]
@@ -584,15 +582,6 @@ dependencies = [
 sdist = { url = "https://files.pythonhosted.org/packages/57/31/3e632ebce43c684dcc6eead4660b33307e6153be87e33c14e1ed9875deff/kombu-5.7.0.tar.gz", hash = "sha256:31e62fdfd2381caa3422f8e02b84a491d9a2180ddda74507b57f4cb1e1c2c2c9", size = 627051, upload-time = "2026-11-03T05:58:33.446Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/84/20/f73d8e0bff9708b0f2337220be1b5d7ebd738bc3a89b63cf44d257157014/kombu-5.7.0-py3-none-any.whl", hash = "sha256:dede73bff4c89175be382c4203d2f167cf7017c384396ec75c36a1b5678f1587", size = 266635, upload-time = "2026-11-03T05:58:31.475Z" },
-]
-
-[[package]]
-name = "kombu-asyncio"
-version = "6.0.0a2"
-source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/8a/81/1978b6712494215b0ae62c7b046473d969d6a4a32450e6ec73cc10ad8992/kombu_asyncio-6.0.0a2.tar.gz", hash = "sha256:8bff8209c53bb33103a145c0cddbfb46dcf0ffe8444bcf13315d392d3e5cef53", size = 133679, upload-time = "2026-03-14T12:34:32.526Z" }
-wheels = [
-    { url = "https://files.pythonhosted.org/packages/8f/37/21eac1d5fc8ce5c7784e572fd22898af1772e4716d40dcd70a6186f6b47f/kombu_asyncio-6.0.0a2-py3-none-any.whl", hash = "sha256:52df96ffece48e9d49e613dc2dd4ebb2a45b479fbfe485ae80ce6675c3b26423", size = 113712, upload-time = "2026-03-14T12:34:31.269Z" },
 ]
 
 [[package]]
