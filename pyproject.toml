@@ -40,7 +40,7 @@ Changelog = "https://oliverhaas.github.io/django-tasks-celery/reference/changelo
 [dependency-groups]
 dev = [
   "celery>=5.4,<6",
-  "django-stubs==6.1.2",
+  "django-stubs==6.1.3",
   "mypy==2.4.1",
   "pre-commit==4.7.0",
   "pytest-cov==7.1.0",
@@ -48,9 +48,9 @@ dev = [
   "pytest-mock==3.17.0",
   "pytest==9.2.0",
   "redis>=5",
-  "ruff==0.17.6",
+  "ruff==0.17.7",
   "testcontainers[redis]>=4.10",
-  "ty==1.1.0",
+  "ty==1.4.0",
 ]
 docs = ["mkdocs==1.6.1", "mkdocs-material==9.8.2", "mike==2.2.0"]
 
