@@ -146,7 +146,7 @@ wheels = [
 
 [[package]]
 name = "celery-asyncio"
-version = "6.0.0a7"
+version = "6.0.0a9"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "asgiref" },
@@ -154,11 +154,12 @@ dependencies = [
     { name = "click-didyoumean" },
     { name = "click-plugins" },
     { name = "python-dateutil" },
+    { name = "tzdata" },
     { name = "tzlocal" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/9c/18/0e21a98aec795381182ea9c862767e2cfacf6f7565fbc8d04e5daf523dcb/celery_asyncio-6.0.0a7.tar.gz", hash = "sha256:c31e7aa8a2db457a634aabd27ad9a57d561d17021fde339692758b3c4309947a", size = 866874, upload-time = "2026-11-30T21:36:57.729Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/c0/49/df1f754645620cf57efa0e545bef0de0791c7788859bec85a4fcd366a4f9/celery_asyncio-6.0.0a9.tar.gz", hash = "sha256:2f7236ec9fc57b20ed661edcff5f4801cc7733759ec0afb83477bc65785d94c8", size = 1208596, upload-time = "2026-12-23T17:07:12.805Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/31/11/6ddc0f92bcee42846dbb285970b18e061f709e76a5df51a8008c3b2963ed/celery_asyncio-6.0.0a7-py3-none-any.whl", hash = "sha256:240cb6996dd12e7d31a4348d1ac3322f7c913a5c40abf12e03c95dd64d6ad63e", size = 530537, upload-time = "2026-11-30T21:36:55.697Z" },
+    { url = "https://files.pythonhosted.org/packages/48/5a/9329e1c6a6392659510404203de362aaadd23cb806fe4013832b2e92b184/celery_asyncio-6.0.0a9-py3-none-any.whl", hash = "sha256:a5ac5331e53a566384857cfce91d4d33fcd86d0b7609218f4b1dfeeddda8fd23", size = 590471, upload-time = "2026-12-23T17:07:10.941Z" },
 ]
 
 [[package]]
